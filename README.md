@@ -1,23 +1,20 @@
-## Hi there 👋 Israel here!
+## Hi, I'm Iyanuoluwa 👋
 
-**Backend Engineer** · C#/.NET first, then Go, TypeScript and Python · Lagos, Nigeria 🇳🇬 (UTC+1) · Open to remote positions
+I'm a backend engineer in Lagos, Nigeria 🇳🇬 (UTC+1). I write mostly C# and Python, some TypeScript, and I'm learning Rust and Golang. Open to remote roles.
 
-I build the parts of an application nobody sees but everybody relies on: stable APIs and the infrastructure that keeps them running. Most of what I've shipped started with a failure I hit twice: a bill nobody noticed, a backup nobody had tested, boilerplate typed one time too many. So I built each fix once.
+Every project below started in one of three ways: I was curious how something worked, something annoyed me enough to fix it, or I caught myself doing the same monkey job again and decided a tool should do it instead.
 
----
+### 🚀 Here's What I've built
 
-### 💼 Experience
+#### 🧭 [Idari](https://github.com/Oluiy/Idari) · Rust · *newest, just published*
 
-**Product Manager & Software Engineer, Imaginarium Marketing Communications** · *March 2026 – Present · Remote, Lagos*
-- Built an internal analytics system that replaced manual campaign tracking with live reporting.
+[![npm](https://img.shields.io/npm/v/idari.svg?label=npm)](https://www.npmjs.com/package/idari)
+[![Downloads](https://img.shields.io/npm/dt/idari.svg)](https://www.npmjs.com/package/idari)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-yellow.svg)](https://github.com/Oluiy/Idari)
 
-**Backend Engineer, BLYKN** · *April 2026 – October 2026 · Remote*
-- Reduced projected infrastructure spend by **60%** by using a hybrid setup (DigitalOcean Droplets + Azure Service Bus) instead of a full Azure deployment, while meeting a production-grade SLA.
-- Modernized legacy systems: upgraded frameworks, moved deployments to containers, and built a messaging layer that connects independent services.
+**An AI agent just changed dozens of files. Idari tells you what it actually did.**
 
----
-
-### 🚀 Open source I've published
+Not a line diff but a structural one: what moved, which signatures changed and which callers you now need to check. It also catches work the agent left half-done. `git diff` hands you a thousand lines; I wanted to know what actually changed. No AI, no network, no telemetry. *Idari* is Yoruba for "to guide".
 
 #### 🛡️ [FitGuard](https://github.com/Oluiy/ai-cost-guard) · Go
 
@@ -25,7 +22,9 @@ I build the parts of an application nobody sees but everybody relies on: stable 
 [![Downloads](https://img.shields.io/npm/dt/fitguard.svg)](https://www.npmjs.com/package/fitguard)
 [![License: Apache](https://img.shields.io/badge/License-Apache-yellow.svg)](https://github.com/Oluiy/ai-cost-guard/blob/main/LICENSE)
 
-A self-hostable, OpenAI-compatible AI gateway that cuts off runaway LLM bills before they happen. Budgets set aside each request's maximum possible cost before the upstream call, so concurrent requests can't jointly exceed a limit. [Docs](https://ai-cost-guard-ruddy.vercel.app/)
+**Stops runaway LLM bills before they happen.**
+
+A self-hostable, OpenAI-compatible AI gateway: point your app at it by changing one `baseURL`, and it stops requests once the budget runs out. LLM bills climb quickly when nobody is watching, so I wanted a hard limit that can't be crossed. The hard part: when 20 requests arrive at once, checking the budget after each one finishes is already too late. So FitGuard sets aside the worst-case cost of every request before sending it, and returns whatever wasn't used. [Docs](https://ai-cost-guard-ruddy.vercel.app/)
 
 #### 🏗️ [BuildQuickPkg](https://github.com/Oluiy/build-quick-aspnet) · C#/.NET
 
@@ -33,7 +32,9 @@ A self-hostable, OpenAI-compatible AI gateway that cuts off runaway LLM bills be
 [![Downloads](https://img.shields.io/nuget/dt/BuildQuickPkg.svg)](https://www.nuget.org/packages/BuildQuickPkg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Oluiy/build-quick-aspnet/blob/main/LICENSE)
 
-A CLI that scaffolds a Clean Architecture ASP.NET Core solution that builds and runs in seconds, with optional EF Core, JWT, Docker and tests. [Docs](https://oluiy.github.io/build-quick-aspnet/)
+**`dotnet new class` gives your file the wrong namespace. This doesn't.**
+
+A .NET CLI tool that adds correctly-namespaced C# files to any project, and scaffolds a full Clean Architecture solution when you're starting from scratch. I built it after fixing the same namespaces and setting up the same project structure by hand one time too many. [Docs](https://oluiy.github.io/build-quick-aspnet/)
 
 #### 🧩 [agbar](https://github.com/Oluiy/agbar) · TypeScript
 
@@ -42,35 +43,42 @@ A CLI that scaffolds a Clean Architecture ASP.NET Core solution that builds and 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Oluiy/agbar/blob/main/LICENSE)
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Oluiy/badge.svg)](https://hub.xerj.org/contributors/Oluiy)
 
-Grades your backend repo, points out production problems, and explains why each one matters. Works locally.
+**Could you defend this code in a review? Find out in one command, and learn why.**
+
+`agbar check` grades a backend repo for the problems that break in production (leaked secrets, missing timeouts, N+1 queries, no rate limiting) and links every finding to a short lesson. It runs entirely on your machine.
 
 ---
 
-### 🧑🏾‍💻 Stack
+### 🧑🏾‍💻 What I work with
 
-- **Languages:** C#, Go, TypeScript, Python, SQL · *learning:* Rust
+- **Languages:** C#, Python, TypeScript, SQL · *learning:* Rust, Golang
 - **Backend & data:** ASP.NET Core, Node.js (NestJS, Express), FastAPI · PostgreSQL, MySQL, MongoDB, Redis · EF Core, Prisma
-- **Cloud & DevOps:** Docker, Kubernetes, Azure, DigitalOcean, AWS, GitHub Actions
+- **Cloud & DevOps:** Docker, Azure, DigitalOcean, AWS, GitHub Actions
 - **Frontend:** React, Tailwind CSS
 
 ---
 
 ### 🎓 Education
 
-**B.Sc. Computer Science**, Covenant University, Ota, Nigeria · *2023 – Present*
+**B.Sc. Computer Science**, Covenant University, Ota, Nigeria · *2023 – 2027*
 
 Certificates: Docker Foundations · Ubuntu Linux · Prompt Engineering for LLMs (OBTranslate)
 
 ---
 
-### 📫 Let's talk
+### ✍️ I write too
 
-Building something backend-heavy? I'd love to hear about it.
+I write about what I learn while building these.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-israel--akinboyewa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/israel-akinboyewa)
-[![Email](https://img.shields.io/badge/Email-akinboyewaiyanuoluwa15@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:akinboyewaiyanuoluwa15@gmail.com)
 [![Substack](https://img.shields.io/badge/Substack-iyanuoluwaubuntu-FF6719?logo=substack&logoColor=white)](https://substack.com/@iyanuoluwaubuntu)
 [![Medium](https://img.shields.io/badge/Medium-akinboyewaiyanuoluwa15-000000?logo=medium&logoColor=white)](https://medium.com/@akinboyewaiyanuoluwa15)
+
+---
+
+### 📫 Say hi
+
+[![Email](https://img.shields.io/badge/Email-akinboyewaiyanuoluwa15@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:akinboyewaiyanuoluwa15@gmail.com)
 
 ---
 
